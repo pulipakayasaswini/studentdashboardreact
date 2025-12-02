@@ -1,0 +1,30 @@
+.dashboard-footer {
+  width: 100%;
+  background: #0f172a;
+  color: #cbd5e1;
+  padding: 14px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px;
+  border-top: 1px solid #1e293b;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  z-index: 100;
+}
+
+.dashboard-footer strong {
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .dashboard-footer {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 14px;
+    text-align: center;
+  }
+}
